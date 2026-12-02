@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezclasslists",
     "description": "Adds a \"Lists by class\" tab to the Exponential administration interface that lists content objects by content class, sorted and paged, so they can be viewed, edited or removed quickly.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": ["exponential", "exponential-extension", "ezpublish-legacy", "admin", "content class", "list"],
     "homepage": "https://github.com/se7enxweb/ezclasslists",
     "license": "GPL-2.0-only",
@@ -24,10 +24,11 @@
     },
     "require": {
         "php": ">=8.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
         "installer-name": "ezclasslists",
+        "exponential-extension-name": "ezclasslists",
         "ezpublish-legacy-extension-name": "ezclasslists"
     }
 }

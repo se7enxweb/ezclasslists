@@ -25,7 +25,7 @@ class ezclasslistsInfo
     public static function info()
     {
         return array( 'Name' => "Exponential Class Lists",
-                      'Version' => "1.3",
+                      'Version' => "1.4",
                       'Copyright' => "Copyright (C) 1999-2011 Damien POBEL, Copyright (C) 2026 7x",
                       'License' => "GNU General Public License v2.0",
                       'Info_url' => "https://github.com/se7enxweb/ezclasslists"
