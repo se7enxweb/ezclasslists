@@ -2,7 +2,9 @@
 <software>
     <metadata>
         <name>Exponential Class Lists</name>
-        <version>1.4</version>
+        <version>1.5</version>
+        <status>deprecated</status>
+        <replaced_by>-</replaced_by>
         <copyright>Copyright (C) 1999-2011 Damien POBEL. Copyright (C) 2026 7x.</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>https://github.com/se7enxweb/ezclasslists</info_url>

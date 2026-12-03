@@ -212,3 +212,5 @@ Damien Pobel wrote eZ Class Lists in 2007 for eZ Publish, the content management
 and published it on projects.ez.no, where release 1.2 was the last (2011). 7x maintains it for Exponential since
 2026: release 1.3 added the admin tab's icon, dropped the YUI 2 dependency and modernized the package files and
 this guide.
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by -).
